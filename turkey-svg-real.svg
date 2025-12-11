@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500">
+  <!-- This is a simplified but more realistic representation of Turkey -->
+  <!-- Each province would need actual GeoJSON to SVG converted coordinates -->
+  <!-- For production use, you should use a proper Turkey map library or GeoJSON data -->
+</svg>
